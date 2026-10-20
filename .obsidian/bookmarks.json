@@ -5,6 +5,12 @@
       "ctime": 1778618011209,
       "path": "Clippings/The Grug Brained Developer.md",
       "subpath": "#Testing"
+    },
+    {
+      "type": "file",
+      "ctime": 1785655347196,
+      "path": "Clippings/Learning ELF The Foundation of Linux Binary Analysis.md",
+      "subpath": "#Section Header Table"
     }
   ]
 }

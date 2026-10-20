@@ -44,17 +44,11 @@ complexity *very* bad
 
 complexity *very*, *very* bad
 
-given choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex
-
-complexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime
-
 one day code base understandable and grug can get work done, everything good!
 
 next day impossible: complexity demon spirit has entered code and very dangerous situation!
 
 grug no able see complexity demon, but grug sense presence in code base
-
-demon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise
 
 club not work on demon spirit complexity and bad idea actually hit developer who let spirit in with club: sometimes grug himself!
 
@@ -81,7 +75,6 @@ but grug must to grug be true, and "no" is magic grug word. Hard say at first, e
 is ok: how many shiney rock grug really need anyway?
 
 ## Saying ok
-
 sometimes compromise necessary or no shiney rock, mean no dinosaur meat, not good, wife firmly remind grug about young grugs at home need roof, food, and so forth, no interest in complexity demon spirit rant by grug for fiftieth time
 
 in this situation, grug recommend "ok"

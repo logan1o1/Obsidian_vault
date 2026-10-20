@@ -1,9 +1,9 @@
 {
 	"nodes":[
-		{"id":"152e8b3adc46cabc","type":"text","text":"","x":-1600,"y":-38,"width":250,"height":289},
-		{"id":"456ed76837725b9f","type":"text","text":"","x":-200,"y":-38,"width":250,"height":289},
+		{"id":"152e8b3adc46cabc","type":"text","text":"","x":-1600,"y":-38,"width":250,"height":289,"color":"3"},
+		{"id":"456ed76837725b9f","type":"text","text":"","x":-200,"y":-38,"width":250,"height":289,"color":"5"},
 		{"id":"219f5a371950b2f3","type":"text","text":"","x":-1600,"y":1000,"width":250,"height":289,"color":"6"},
-		{"id":"16c1f922d595cecd","type":"text","text":"","x":-200,"y":1000,"width":250,"height":289}
+		{"id":"16c1f922d595cecd","type":"text","text":"","x":-200,"y":1000,"width":250,"height":289,"color":"4"}
 	],
 	"edges":[
 		{"id":"ee5e4fcf3edddbfa","fromNode":"219f5a371950b2f3","fromSide":"bottom","toNode":"152e8b3adc46cabc","toSide":"top"},
@@ -95,6 +95,11 @@
 		{"id":"d3d453374c023e9d","fromNode":"16c1f922d595cecd","fromSide":"bottom","toNode":"456ed76837725b9f","toSide":"right"},
 		{"id":"80c48f3fd0a6a5d8","fromNode":"219f5a371950b2f3","fromSide":"bottom","toNode":"152e8b3adc46cabc","toSide":"left"},
 		{"id":"0674de3504e8c609","fromNode":"219f5a371950b2f3","fromSide":"left","toNode":"456ed76837725b9f","toSide":"right"},
-		{"id":"dbc1cc5b223bb425","fromNode":"219f5a371950b2f3","fromSide":"top","toNode":"456ed76837725b9f","toSide":"right"}
+		{"id":"dbc1cc5b223bb425","fromNode":"219f5a371950b2f3","fromSide":"top","toNode":"456ed76837725b9f","toSide":"right"},
+		{"id":"e2896bc95156fe57","fromNode":"152e8b3adc46cabc","fromSide":"right","toNode":"16c1f922d595cecd","toSide":"left"},
+		{"id":"efe7df346a9ee721","fromNode":"456ed76837725b9f","fromSide":"left","toNode":"219f5a371950b2f3","toSide":"top"},
+		{"id":"83766eb1be3629b5","fromNode":"219f5a371950b2f3","fromSide":"right","toNode":"456ed76837725b9f","toSide":"right"},
+		{"id":"9a9ffe2f211a1a92","fromNode":"219f5a371950b2f3","fromSide":"left","toNode":"152e8b3adc46cabc","toSide":"top"},
+		{"id":"ffa7a66f132f77ae","fromNode":"219f5a371950b2f3","fromSide":"left","toNode":"152e8b3adc46cabc","toSide":"left"}
 	]
 }

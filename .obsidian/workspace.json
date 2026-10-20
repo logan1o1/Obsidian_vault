@@ -11,10 +11,14 @@
             "id": "b6726a17aaff2ae2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Learning ELF The Foundation of Linux Binary Analysis.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Learning ELF The Foundation of Linux Binary Analysis"
             }
           }
         ]
@@ -37,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -70,11 +76,12 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 284.5
   },
   "right": {
     "id": "1e192643d3252df8",
@@ -179,16 +186,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "b6726a17aaff2ae2",
+  "active": "459d92c74b239100",
   "lastOpenFiles": [
-    "Clippings/The best engineering interview question I’ve ever gotten, Part 1.md",
+    "Clippings/Learning ELF The Foundation of Linux Binary Analysis.md",
+    "Some basics.md",
+    "Bullshit.canvas",
+    "Untitled.base",
+    "Welcome.md",
     "Clippings/The Grug Brained Developer.md",
-    "Clippings/Gophercon Latam 2025 - Serving TUIs over SSH using Go ✨.md",
+    "Important stuff.md",
+    "Untitled 2.md",
+    "Untitled 1.md",
     "Clippings/Designing a Scalable Database Schema for Reddit-like Comments.md",
     "Clippings/Types of Cache.md",
-    "Welcome.md",
-    "Bullshit.canvas",
-    "Clippings",
-    "Untitled.md"
+    "Clippings/The best engineering interview question I’ve ever gotten, Part 1.md",
+    "Clippings/Gophercon Latam 2025 - Serving TUIs over SSH using Go ✨.md",
+    "Clippings"
   ]
 }
